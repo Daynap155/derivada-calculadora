@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/derivada-calculadora/static/css/main.8c2938c3.css",
+    "main.js": "/derivada-calculadora/static/js/main.361eea0c.js",
+    "index.html": "/derivada-calculadora/index.html",
+    "main.8c2938c3.css.map": "/derivada-calculadora/static/css/main.8c2938c3.css.map",
+    "main.361eea0c.js.map": "/derivada-calculadora/static/js/main.361eea0c.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.8c2938c3.css",
+    "static/js/main.361eea0c.js"
+  ]
+}
